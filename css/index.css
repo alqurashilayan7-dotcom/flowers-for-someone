@@ -109,3 +109,6 @@ a {
   fill: white;
   transform: scale(1.2);
 }
+body, .title {
+  font-family: "Times New Roman", Times, serif;
+}
