@@ -1237,3 +1237,13 @@ body {
 .flower--3 .flower__leaf {
   background-image: linear-gradient(to top, #be185d, #f9a8d4);
 }
+/* Different green shades for stems & leaves */
+.flower--1 .flower__line, .flower--1 .flower__line__leaf { background: linear-gradient(to top, #064e3b, #10b981); }
+.flower--2 .flower__line, .flower--2 .flower__line__leaf { background: linear-gradient(to top, #14532d, #4ade80); }
+.flower--3 .flower__line, .flower--3 .flower__line__leaf { background: linear-gradient(to top, #1a2e05, #84cc16); }
+.flower--4 .flower__line, .flower--4 .flower__line__leaf { background: linear-gradient(to top, #0f766e, #2dd4bf); }
+.flower--5 .flower__line, .flower--5 .flower__line__leaf { background: linear-gradient(to top, #166534, #22c55e); }
+.flower--6 .flower__line, .flower--6 .flower__line__leaf { background: linear-gradient(to top, #365314, #a3e635); }
+.flower--7 .flower__line, .flower--7 .flower__line__leaf { background: linear-gradient(to top, #065f46, #34d399); }
+.flower--8 .flower__line, .flower--8 .flower__line__leaf { background: linear-gradient(to top, #14532d, #15803d); }
+.flower--9 .flower__line, .flower--9 .flower__line__leaf { background: linear-gradient(to top, #115e59, #5eead4); }
