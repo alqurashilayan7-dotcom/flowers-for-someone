@@ -1284,3 +1284,9 @@ body {
 .flower--6 .flower__leaf {
   border-radius: 45% 45% 10% 10% / 85% 85% 15% 15%;
 }
+.flower__g-front__leaf,
+.flower__g-fr__leaf,
+.flower__g-right .leaf,
+.long-g .leaf {
+  filter: hue-rotate(85deg) saturate(1.4) brightness(0.95) !important;
+}
